@@ -1,0 +1,166 @@
+
+*{box-sizing: border-box	;}
+.main{
+	width: 750px;height: 302px;background-image: url(../images/banner.png);
+	margin: auto;
+}
+.bg{
+	width: 342px;height: 302px;
+	float: left;
+	position: relative;
+}
+.pic{
+	width: 405px;height: 302px;
+	float: left;
+	position: relative;
+}
+#img1{
+	position: absolute;
+	right: 10px;
+	top: 0px;
+	padding-right: 10px;
+}
+.img2{
+	position: absolute;
+	left: 10px;
+	top: 0px;
+
+}
+.img3{
+	position: absolute;
+	left: 10px;
+	top: 115px;
+	z-index: 1;
+	padding-left: 62px;
+	top: 77px;
+}
+.img4{
+	position: absolute;
+	left: 0px;
+	top: 143px;
+	z-index: 3;
+	padding-left: -2px;
+}
+.text{
+	position: absolute;
+	top: 65px;
+	font-size: 26px;
+	color: white;
+	padding-left: 10px;
+	font-weight: bold;
+}
+.design{
+	position: absolute;
+	font-size: 16px;
+	vertical-align: bottom;
+	bottom:2px;
+}
+.main4{
+	width: 750px;height: 403px;background-color: white;
+	margin: auto;
+}
+.nav{
+	width: 750px;height: 45px;background-image: linear-gradient(to bottom,#e9e9e9,#c3c3c3);
+	box-shadow: 0px 2px 5px ;
+}
+.nav ul li a{
+	text-decoration: none;
+	color: grey;
+	font-weight: bold;
+}
+.nav ul li a:hover{
+	color: red;
+}
+.nav li{
+	float: left;
+	list-style: none;
+	margin-right: 25px;
+	top: 15px;
+	padding: 14px;
+}
+.nav ul{
+	margin: auto;
+}
+.main2{
+	width: 750px;height: 358px;
+}
+.content{
+	width: 430px;height: 358px;
+	float: left;
+	padding-top: 15px;
+}
+.head{
+	width: 320px;height: 358px;
+	float: left;
+}
+.c{
+	width: 280px;
+	background-color: #f1f1f1;
+	text-align: center;
+}
+
+.a{
+	margin: 13px;
+	font-size: 13px;
+	text-indent: 15px;
+}
+/*.one{
+	padding-left: 25px;
+}*/
+
+.main3{
+	width: 750px;height: 200px;
+	margin: auto;
+	
+}
+.av{
+		width: 430px;height: 200px;background-color: #ffffff);
+		float: left;
+		position: relative;
+}
+.img5{
+	position: absolute;
+	box-shadow: 0px 2px 5px ;
+	top: 62px;
+	left:10px;
+}
+.img6{
+	position: absolute;
+	box-shadow: 0px 2px 5px ;
+	left: 140px;
+	top: 62px;
+}
+.img7{
+	position: absolute;
+	box-shadow: 0px 2px 5px ;
+    right: 90px;
+    top: 62px;
+}
+.ac{
+		width: 320px;height: 200px;background-image: linear-gradient(#f1f1f1,#ffffff);	
+		float: left;
+}
+.two{
+	font-size: 25px;
+    margin-bottom: 0px;
+}
+.one span{
+	color: red;
+}
+.two span{
+	color: red;
+}
+.one{
+	color: #b5b5b5;
+}
+.two{
+	color: #b5b5b5;
+}
+.a span{
+	color: #e2e2e2;
+}
+.d{
+	width: 280px;
+	background-color: #f1f1f1;
+	text-align: center;
+}
